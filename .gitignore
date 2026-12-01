@@ -8,12 +8,6 @@ yarn-error.log*
 dist/
 build/
 
-# Test output
-coverage/
-test-output.docx
-test-output/
-tests/output/
-
 # IDE files
 .idea/
 .vscode/
@@ -23,9 +17,6 @@ tests/output/
 # OS files
 .DS_Store
 Thumbs.db
-
-# Test runner
-vitest.config.ts.timestamp-*
 
 # docx
 *.docx

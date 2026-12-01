@@ -156,7 +156,6 @@ const fromDocx = await convertDocxToMarkdown(docxBuffer)
 ```bash
 pnpm install
 pnpm run typecheck
-pnpm test
 pnpm run build
 ```
 

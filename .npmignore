@@ -2,17 +2,11 @@
 src/
 *.ts
 
-# Test files
-__tests__/
-*.test.ts
-test-output/
-
 # Config files
 .git/
 .gitignore
 .npmignore
 tsconfig.json
-vitest.config.ts
 
 # IDE files
 .idea/
